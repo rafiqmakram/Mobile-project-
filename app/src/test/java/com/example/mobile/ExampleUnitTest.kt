@@ -1,4 +1,4 @@
-package com.example.mobile
+package com.example.trial2
 
 import org.junit.Test
 
